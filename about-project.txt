@@ -1,0 +1,7 @@
+CET3016 Enterprise Software Engineering
+
+This repository is created for GitHub practical activities.
+
+Branch: feature-update
+
+Purpose: Learning Git and GitHub.
